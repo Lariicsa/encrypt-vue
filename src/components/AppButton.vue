@@ -20,7 +20,7 @@ const size = computed(() => {
 const props = defineProps({
   color: {
     type: String,
-    default: "peach",
+    default: "blue",
   },
   size: {
     type: String,
@@ -55,7 +55,7 @@ const click = () => {
 </script>
 <template>
   <a v-if="isLink" :href="link" target="_blank"
-    class="flex  justify-center items-center border-none rounded-md text-center" role="button"
+    class="flex justify-center items-center border-none rounded-md text-center" role="button"
     :class="`${color} ${size}`">
     <slot></slot>
   </a>

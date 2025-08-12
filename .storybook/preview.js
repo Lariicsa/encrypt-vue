@@ -1,4 +1,7 @@
 /** @type { import('@storybook/vue3-vite').Preview } */
+import '../src/assets/main.css'; // Ajusta esta ruta según tu estructura
+import 'tailwindcss/tailwind.css'
+
 const preview = {
   parameters: {
     controls: {
